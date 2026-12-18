@@ -1,0 +1,10 @@
+C:\Users\user\Desktop\Neironki-master\Neironki\bin\Debug\Neironki.exe.config
+C:\Users\user\Desktop\Neironki-master\Neironki\bin\Debug\Neironki.exe
+C:\Users\user\Desktop\Neironki-master\Neironki\bin\Debug\Neironki.pdb
+C:\Users\user\Desktop\Neironki-master\Neironki\obj\Debug\Neironki.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Neironki-master\Neironki\obj\Debug\Neironki.Form1.resources
+C:\Users\user\Desktop\Neironki-master\Neironki\obj\Debug\Neironki.Properties.Resources.resources
+C:\Users\user\Desktop\Neironki-master\Neironki\obj\Debug\Neironki.csproj.GenerateResource.cache
+C:\Users\user\Desktop\Neironki-master\Neironki\obj\Debug\Neironki.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Neironki-master\Neironki\obj\Debug\Neironki.exe
+C:\Users\user\Desktop\Neironki-master\Neironki\obj\Debug\Neironki.pdb
